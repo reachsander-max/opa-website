@@ -14,14 +14,16 @@
   <meta property="og:title" content="William Habraken — footwear collector, museum founder, author">
   <meta property="og:description" content="William (Boy) Habraken, born in 1944 in Eindhoven, is a Dutch footwear collector, founder of the SONS museum in Kruisem, Belgium, and author published by Mercury International.">
   <meta property="og:image" content="https://www.williamhabraken.com/images/og.jpg">
-  <meta property="og:image:alt" content="Composite of the Giza pyramids and a sculpted face, from the previous William Habraken website">
+  <meta property="og:image:alt" content="Composite of the Giza pyramids and a sculpted face">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="William Habraken — footwear collector, museum founder, author">
   <meta name="twitter:description" content="William (Boy) Habraken, born in 1944 in Eindhoven, is a Dutch footwear collector, founder of the SONS museum in Kruisem, Belgium, and author published by Mercury International.">
   <meta name="twitter:image" content="https://www.williamhabraken.com/images/og.jpg">
-  <meta name="theme-color" content="#f3eee4">
+  <meta name="theme-color" content="#0b1f3a">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.className += " js";</script>
+  <script src="js/nav.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,7 +64,8 @@
     </div>
     <nav class="nav" aria-label="Primary">
       <div class="wrap">
-        <ul>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul id="nav-list">
           <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="collections.html">Collections</a></li>
           <li><a href="books.html">Books</a></li>
@@ -75,13 +78,15 @@
       </div>
     </nav>
   </header>
-  <main id="content" class="wrap">
+  <main id="content">
+  <section class="hero">
+   <div class="wrap">
     <p class="kicker">About</p>
     <h1 class="page-title">William (Boy) Habraken</h1>
     <div class="intro-grid">
       <figure class="portrait">
         <img src="images/william-habraken.jpg" width="480" height="270" alt="William Habraken seated on a red sofa in a shoe gallery, one hand raised as he speaks.">
-        <figcaption>William Habraken in the shoe museum. Photograph from the previous williamhabraken.com.</figcaption>
+        <figcaption>William Habraken in the shoe museum.</figcaption>
       </figure>
       <div>
         <p class="lede">Dutch footwear collector, founder of the SONS (Shoes or No Shoes) museum in Kruisem, Belgium, and author.</p>
@@ -89,6 +94,9 @@
         <p>This site gathers the public record: <a href="collections.html">collections</a>, <a href="books.html">books</a>, <a href="videos.html">films</a>, <a href="press.html">press</a>, <a href="lectures.html">lectures</a> and <a href="awards.html">awards</a>.</p>
       </div>
     </div>
+   </div>
+  </section>
+  <div class="wrap page-body">
 
     <h2>Biography</h2>
     <div class="prose">
@@ -111,14 +119,15 @@
     <div class="figure-row">
       <figure>
         <img src="images/museum-gallery.jpg" width="275" height="183" alt="Rows of glass cases filled with footwear in a darkened museum gallery.">
-        <figcaption>Cases of footwear at SONS. Photograph from the previous website.</figcaption>
+        <figcaption>Cases of footwear at SONS.</figcaption>
       </figure>
       <figure>
-        <img src="images/previous-site-header.jpg" width="1400" height="922" alt="Composite of the pyramids at Giza laid over a sculpted face.">
-        <figcaption>Header image from the previous williamhabraken.com, used there with his writing on ancient technology.</figcaption>
+        <img src="images/header-pyramids.jpg" width="1400" height="922" alt="Composite of the pyramids at Giza laid over a sculpted face.">
+        <figcaption>The pyramids at Giza laid over a sculpted face.</figcaption>
       </figure>
     </div>
 
+  </div>
   </main>
   <footer class="site-footer">
     <div class="wrap">

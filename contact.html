@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact — William Habraken</title>
-  <meta name="description" content="How to reach William Habraken by email, and the SONS museum in Kruisem through shoesornoshoes.com.">
+  <meta name="description" content="Send William Habraken a message with the contact form, or reach the SONS museum in Kruisem through shoesornoshoes.com.">
   <meta name="author" content="William Habraken">
   <link rel="canonical" href="https://www.williamhabraken.com/contact.html">
   <meta property="og:site_name" content="William Habraken">
@@ -12,16 +12,18 @@
   <meta property="og:locale" content="en">
   <meta property="og:url" content="https://www.williamhabraken.com/contact.html">
   <meta property="og:title" content="Contact — William Habraken">
-  <meta property="og:description" content="How to reach William Habraken by email, and the SONS museum in Kruisem through shoesornoshoes.com.">
+  <meta property="og:description" content="Send William Habraken a message with the contact form, or reach the SONS museum in Kruisem through shoesornoshoes.com.">
   <meta property="og:image" content="https://www.williamhabraken.com/images/og.jpg">
-  <meta property="og:image:alt" content="Composite of the Giza pyramids and a sculpted face, from the previous William Habraken website">
+  <meta property="og:image:alt" content="Composite of the Giza pyramids and a sculpted face">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Contact — William Habraken">
-  <meta name="twitter:description" content="How to reach William Habraken by email, and the SONS museum in Kruisem through shoesornoshoes.com.">
+  <meta name="twitter:description" content="Send William Habraken a message with the contact form, or reach the SONS museum in Kruisem through shoesornoshoes.com.">
   <meta name="twitter:image" content="https://www.williamhabraken.com/images/og.jpg">
-  <meta name="theme-color" content="#f3eee4">
+  <meta name="theme-color" content="#0b1f3a">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.className += " js";</script>
+  <script src="js/nav.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -32,7 +34,8 @@
     </div>
     <nav class="nav" aria-label="Primary">
       <div class="wrap">
-        <ul>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul id="nav-list">
           <li><a href="index.html">Home</a></li>
           <li><a href="collections.html">Collections</a></li>
           <li><a href="books.html">Books</a></li>
@@ -48,10 +51,29 @@
   <main id="content" class="wrap">
     <p class="kicker">Write</p>
     <h1 class="page-title">Contact</h1>
-    <p class="lede">There is no form on this site. It is a static page, with nowhere for a form to send mail.</p>
+    <p class="lede">Your message goes straight to William; he will reply by email.</p>
 
-    <h2>Email</h2>
-    <p><a href="mailto:williamboyhabraken@gmail.com">williamboyhabraken@gmail.com</a></p>
+    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="4aaeee1d-04d2-462f-b968-046dd9fcdc56">
+      <input type="hidden" name="subject" value="New message from williamhabraken.com">
+      <input type="hidden" name="from_name" value="williamhabraken.com">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" aria-hidden="true" style="display:none">
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="7" required></textarea>
+      </div>
+      <button type="submit" class="button">Send message</button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+    <noscript><p>Without JavaScript, the form still sends, but no thank-you message is shown here.</p></noscript>
 
     <h2>Museum</h2>
     <div class="prose">
@@ -76,5 +98,32 @@
       <p>The collections are at the <a href="https://shoesornoshoes.com/">SONS museum</a> in Kruisem, Belgium. Details on this site were checked in December 2026.</p>
     </div>
   </footer>
+  <script>
+    (function () {
+      var form = document.querySelector('.contact-form');
+      var status = document.getElementById('form-status');
+      if (!form || !window.fetch) return;
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var button = form.querySelector('button[type="submit"]');
+        button.disabled = true;
+        status.textContent = 'Sending…';
+        fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+          .then(function (r) { return r.json(); })
+          .then(function (data) {
+            if (data.success) {
+              form.reset();
+              status.textContent = 'Thank you. Your message has been sent to William.';
+            } else {
+              status.textContent = 'Sorry, the message could not be sent. Please try again later.';
+            }
+          })
+          .catch(function () {
+            status.textContent = 'Sorry, the message could not be sent. Please try again later.';
+          })
+          .then(function () { button.disabled = false; });
+      });
+    })();
+  </script>
 </body>
 </html>

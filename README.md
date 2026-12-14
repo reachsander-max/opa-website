@@ -73,10 +73,10 @@ Do not run a build. Publish the folder as it is. `CNAME` contains `www.williamha
 | `press.html` | Press and articles |
 | `lectures.html` | Lectures and exhibitions |
 | `awards.html` | Guinness World Records and De Gouden Koe |
-| `contact.html` | Email and the museum |
+| `contact.html` | Contact form (Web3Forms) and the museum |
 | `404.html` | Not found |
 | `css/style.css` | All of the layout |
-| `images/` | Photographs from the previous site, and book covers |
+| `images/` | Photographs, and book covers |
 | `favicon.svg` | Monogram |
 | `CNAME` | `www.williamhabraken.com` |
 | `sitemap.xml`, `robots.txt` | For search engines |
