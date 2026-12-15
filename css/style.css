@@ -1136,3 +1136,37 @@ p .button {
   font-weight: 600;
   letter-spacing: -0.005em;
 }
+
+/* ---------- Press clipping (two scanned pages) ---------- */
+.clipping {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.clipping figure {
+  margin: 0;
+  padding: 0.4rem;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.clipping img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.clipping figcaption {
+  margin: 0.4rem 0.2rem 0.1rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 760px) {
+  .clipping {
+    grid-template-columns: 1fr;
+  }
+}
