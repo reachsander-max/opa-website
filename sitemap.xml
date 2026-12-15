@@ -1,11 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.williamhabraken.com/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://www.williamhabraken.com/collections.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://www.williamhabraken.com/books.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://www.williamhabraken.com/videos.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://www.williamhabraken.com/press.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://www.williamhabraken.com/lectures.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://www.williamhabraken.com/awards.html</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://www.williamhabraken.com/contact.html</loc><lastmod>2026-12-14</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.williamhabraken.com/</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/nl/</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/collections.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/collections.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/collections.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/collections.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/nl/collections.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/collections.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/collections.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/collections.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/books.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/books.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/books.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/books.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/nl/books.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/books.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/books.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/books.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/videos.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/videos.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/nl/videos.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/videos.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/press.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/press.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/press.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/nl/press.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/press.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/press.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/press.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/lectures.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/lectures.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/lectures.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/lectures.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/nl/lectures.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/lectures.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/lectures.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/lectures.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/awards.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/awards.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/awards.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/awards.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/nl/awards.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/awards.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/awards.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/awards.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/contact.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/contact.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/nl/contact.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/contact.html"/>
+  </url>
 </urlset>

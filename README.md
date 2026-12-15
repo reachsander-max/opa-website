@@ -74,9 +74,16 @@ Do not run a build. Publish the folder as it is. `CNAME` contains `www.williamha
 | `lectures.html` | Lectures and exhibitions |
 | `awards.html` | Guinness World Records and De Gouden Koe |
 | `contact.html` | Contact form (Web3Forms) and the museum |
-| `404.html` | Not found |
+| `404.html` | Not found (with a short Dutch note) |
+| `nl/*.html` | Dutch version of every page above (same file names). Shares `css/`, `js/` and `images/` through `../` paths |
 | `css/style.css` | All of the layout |
 | `images/` | Photographs, and book covers |
 | `favicon.svg` | Monogram |
 | `CNAME` | `www.williamhabraken.com` |
 | `sitemap.xml`, `robots.txt` | For search engines |
+
+## Dutch version
+
+Every page has a Dutch twin in `nl/` with the same file name (`nl/index.html` is served at `/nl/`). When you add or change a book, film, article, lecture or award in an English page, make the same change in the matching `nl/` page. The EN | NL switch in each header links to the counterpart page, and each page carries `hreflang` links and a `sitemap.xml` entry for both languages.
+
+Every link to another site, and every PDF, opens in a new tab: `target="_blank" rel="noopener noreferrer"`. Links between pages of this site stay in the same tab.
