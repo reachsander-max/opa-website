@@ -1128,3 +1128,11 @@ p .button {
 .credit-line a {
   color: var(--ink-soft);
 }
+
+.feature figcaption .caption-text {
+  display: block;
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
