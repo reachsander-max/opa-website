@@ -1016,3 +1016,103 @@ p .button {
     justify-content: flex-start;
   }
 }
+
+/* ---------- Feature photo (homepage) ---------- */
+.feature {
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  background: var(--navy);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--navy-700);
+}
+
+.feature picture {
+  display: block;
+  overflow: hidden;
+}
+
+.feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: 50% 38%;
+  transform: scale(1);
+  transition: transform 1.4s cubic-bezier(0.2, 0.6, 0.2, 1);
+  will-change: transform;
+}
+
+.feature:hover img,
+.feature:focus-within img {
+  transform: scale(1.06);
+}
+
+.feature figcaption {
+  margin: 0;
+  padding: 0.9rem 1.25rem 1rem;
+  color: var(--sky);
+  font-size: 0.98rem;
+  line-height: 1.5;
+  border-top: 3px solid var(--gold);
+  background: linear-gradient(180deg, var(--navy-700), var(--navy-900));
+}
+
+.feature figcaption strong {
+  display: block;
+  color: #fff;
+  font-size: 1.15rem;
+  letter-spacing: -0.005em;
+}
+
+.feature figcaption a {
+  color: #fff;
+  text-decoration-color: var(--gold);
+}
+
+.feature figcaption a:hover {
+  color: var(--gold);
+}
+
+.feature .credit {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.86rem;
+  opacity: 0.9;
+}
+
+@media (max-width: 760px) {
+  .feature img {
+    aspect-ratio: 4 / 3;
+    object-position: 45% 40%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feature:hover img,
+  .feature:focus-within img {
+    transform: none;
+  }
+}
+
+/* ---------- Books: translation notice, original titles ---------- */
+.book .notice {
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid var(--gold);
+  background: #fbf5e4;
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+}
+
+.book .orig-title {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 1rem;
+  font-weight: 500;
+  font-style: italic;
+  letter-spacing: 0;
+  color: var(--ink-soft);
+}
