@@ -1116,3 +1116,15 @@ p .button {
   letter-spacing: 0;
   color: var(--ink-soft);
 }
+
+/* ---------- Small source credit (books pages) ---------- */
+.credit-line {
+  margin: 2rem 0 0;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  text-align: right;
+}
+
+.credit-line a {
+  color: var(--ink-soft);
+}
