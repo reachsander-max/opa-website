@@ -148,7 +148,7 @@
     return c;
   }
 
-  var SONS_DETAIL_URL = 'https://www.shoesornoshoes.com/details/ethnographic/';
+  var SONS_DETAIL_URL = 'https://shoesornoshoes.com/details/ethnographic/';
 
   // Render an item-number list, turning each number verified on SONS (photo.linkedItems)
   // into a link to its SONS shoe page. Everything else ("etc.", "and", unverified numbers) stays plain text.
