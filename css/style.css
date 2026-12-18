@@ -998,6 +998,7 @@ p .button {
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.4);
   color: #e6edf9;
+}
 
 /* ---------- Photo Gallery ---------- */
 
@@ -1163,6 +1164,12 @@ p .button {
   border-color: var(--navy-700);
 }
 
+.gallery-card:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px var(--navy);
+}
+
 .gallery-thumb-wrap {
   display: flex;
   align-items: center;
@@ -1208,6 +1215,28 @@ p .button {
 .gallery-items {
   font-size: 0.8rem;
   color: var(--ink-soft);
+}
+
+/* SONS shoe links on item numbers (gallery cards + lightbox) */
+
+.sons-item-link {
+  color: var(--royal-deep);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.sons-item-link:hover {
+  color: var(--navy);
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--gold);
+}
+
+.gallery-items .sons-item-link {
+  padding: 0 0.05em;
 }
 
 .gallery-empty {

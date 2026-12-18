@@ -91,6 +91,7 @@
   var T = isNl ? {
     all: 'Alle landen',
     itemsLabel: 'Collectienr.',
+    sonsLink: function (n) { return 'Schoen ' + n + ' bekijken op shoesornoshoes.com (opent in een nieuw tabblad)'; },
     showing: function (n, total) { return n + ' van ' + total + ' foto’s'; },
     empty: 'Geen foto’s gevonden voor deze selectie.',
     loadError: 'De fotogalerij kon niet worden geladen.',
@@ -101,6 +102,7 @@
   } : {
     all: 'All countries',
     itemsLabel: 'Item',
+    sonsLink: function (n) { return 'View shoe ' + n + ' on shoesornoshoes.com (opens in a new tab)'; },
     showing: function (n, total) { return 'Showing ' + n + ' of ' + total + ' photos'; },
     empty: 'No photos match your filter or search.',
     loadError: 'Could not load the photo gallery.',
@@ -144,6 +146,45 @@
     if (p.caption) return c + ' — ' + p.caption;
     if (p.country === 'Other') return T.unlabelled;
     return c;
+  }
+
+  var SONS_DETAIL_URL = 'https://www.shoesornoshoes.com/details/ethnographic/';
+
+  // Render an item-number list, turning each number verified on SONS (photo.linkedItems)
+  // into a link to its SONS shoe page. Everything else ("etc.", "and", unverified numbers) stays plain text.
+  function fillItems(el, photo, prefix) {
+    el.textContent = '';
+    el.appendChild(document.createTextNode(prefix));
+    var linked = {};
+    var list = Array.isArray(photo.linkedItems) ? photo.linkedItems : [];
+    for (var i = 0; i < list.length; i++) linked[String(list[i])] = true;
+    var text = String(photo.items || '');
+    // A suffixed number such as "3536-2" is one token: shown as written, linked to shoe 3536.
+    var re = /\d+(?:-\d+)?/g;
+    var last = 0;
+    var m;
+    while ((m = re.exec(text)) !== null) {
+      if (m.index > last) el.appendChild(document.createTextNode(text.slice(last, m.index)));
+      var num = m[0];
+      var target = parseInt(num, 10);
+      if (linked[String(target)]) {
+        var a = document.createElement('a');
+        a.className = 'sons-item-link';
+        a.href = SONS_DETAIL_URL + target;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.textContent = num;
+        a.title = T.sonsLink(target);
+        a.setAttribute('aria-label', T.sonsLink(target));
+        a.addEventListener('click', function (e) { e.stopPropagation(); });
+        a.addEventListener('keydown', function (e) { e.stopPropagation(); });
+        el.appendChild(a);
+      } else {
+        el.appendChild(document.createTextNode(num));
+      }
+      last = m.index + num.length;
+    }
+    if (last < text.length) el.appendChild(document.createTextNode(text.slice(last)));
   }
 
   function renderFilters() {
@@ -235,9 +276,11 @@
     for (var i = 0; i < filteredPhotos.length; i++) {
       (function (idx) {
         var item = filteredPhotos[idx];
-        var card = document.createElement('button');
-        card.type = 'button';
+        // A div (not a <button>) so the SONS shoe links inside the caption are valid, focusable links.
+        var card = document.createElement('div');
         card.className = 'gallery-card';
+        card.setAttribute('role', 'button');
+        card.tabIndex = 0;
         card.setAttribute('aria-label', T.openPhoto(photoLabel(item)));
 
         var frame = document.createElement('span');
@@ -268,14 +311,22 @@
         if (item.items) {
           var itEl = document.createElement('span');
           itEl.className = 'gallery-items';
-          itEl.textContent = T.itemsLabel + ' ' + item.items;
+          fillItems(itEl, item, T.itemsLabel + ' ');
           meta.appendChild(itEl);
         }
 
         card.appendChild(frame);
         card.appendChild(meta);
-        card.addEventListener('click', function () {
+        card.addEventListener('click', function (e) {
+          if (e.target && e.target.closest && e.target.closest('a')) return;
           openLightbox(idx, card);
+        });
+        card.addEventListener('keydown', function (e) {
+          if (e.target !== card) return;
+          if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+            e.preventDefault();
+            openLightbox(idx, card);
+          }
         });
         frag.appendChild(card);
       })(i);
@@ -294,7 +345,7 @@
     lbCountry.textContent = displayCountry(item.country);
     lbTitle.textContent = item.caption || (item.country === 'Other' ? T.unlabelled : displayCountry(item.country));
     if (item.items) {
-      lbItems.textContent = T.itemsLabel + ': ' + item.items;
+      fillItems(lbItems, item, T.itemsLabel + ': ');
       lbItems.hidden = false;
     } else {
       lbItems.textContent = '';
@@ -318,7 +369,7 @@
     lb.hidden = true;
     document.body.classList.remove('lightbox-open');
     lbImg.removeAttribute('src');
-    if (lastFocused && typeof lastFocused.focus === 'function') {
+    if (lastFocused && typeof lastFocused.focus === 'function' && document.contains(lastFocused)) {
       lastFocused.focus();
     }
   }
