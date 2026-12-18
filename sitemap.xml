@@ -20,6 +20,16 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/collections.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/collections.html"/>
   </url>
+  <url><loc>https://www.williamhabraken.com/gallery.html</loc><lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/gallery.html"/>
+  </url>
+  <url><loc>https://www.williamhabraken.com/nl/gallery.html</loc><lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.williamhabraken.com/gallery.html"/>
+  </url>
   <url><loc>https://www.williamhabraken.com/books.html</loc><lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.williamhabraken.com/books.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.williamhabraken.com/nl/books.html"/>
