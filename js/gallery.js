@@ -141,9 +141,15 @@
   var lastFocused = null;
   var filtersExpanded = false;
 
+  // Optional per-photo Dutch caption (photo.captionNl); falls back to the shared caption.
+  function photoCaption(p) {
+    if (isNl && p.captionNl) return p.captionNl;
+    return p.caption || '';
+  }
+
   function photoLabel(p) {
     var c = displayCountry(p.country);
-    if (p.caption) return c + ' — ' + p.caption;
+    if (photoCaption(p)) return c + ' — ' + photoCaption(p);
     if (p.country === 'Other') return T.unlabelled;
     return c;
   }
@@ -250,6 +256,7 @@
         p.country + ' ' +
         displayCountry(p.country) + ' ' +
         (p.caption || '') + ' ' +
+        (p.captionNl || '') + ' ' +
         (p.items || '')
       ).toLowerCase();
       return hay.indexOf(q) !== -1;
@@ -301,10 +308,10 @@
         cEl.textContent = displayCountry(item.country);
         meta.appendChild(cEl);
 
-        if (item.caption) {
+        if (photoCaption(item)) {
           var capEl = document.createElement('span');
           capEl.className = 'gallery-caption';
-          capEl.textContent = item.caption;
+          capEl.textContent = photoCaption(item);
           meta.appendChild(capEl);
         }
 
@@ -343,7 +350,7 @@
     lbImg.width = item.w;
     lbImg.height = item.h;
     lbCountry.textContent = displayCountry(item.country);
-    lbTitle.textContent = item.caption || (item.country === 'Other' ? T.unlabelled : displayCountry(item.country));
+    lbTitle.textContent = photoCaption(item) || (item.country === 'Other' ? T.unlabelled : displayCountry(item.country));
     if (item.items) {
       fillItems(lbItems, item, T.itemsLabel + ': ');
       lbItems.hidden = false;
