@@ -1170,3 +1170,81 @@ p .button {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- Radio interview, booklet and 2009 clippings ---------- */
+.audio-block {
+  padding: 1.4rem 1.6rem 0.8rem;
+  margin-top: 1.4rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--gold, #c9a24a);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  max-width: 52rem;
+}
+
+.audio-block h2 {
+  margin-top: 0;
+}
+
+.audio-block audio {
+  display: block;
+  width: 100%;
+  max-width: 36rem;
+  margin: 0.6rem 0;
+}
+
+.audio-links {
+  font-size: 0.95rem;
+}
+
+.group-title {
+  margin-top: 2.4rem;
+}
+
+.booklet {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1rem 1.4rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.booklet img {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  box-shadow: var(--shadow);
+}
+
+.clipping a {
+  display: block;
+}
+
+.clipping.one {
+  grid-template-columns: minmax(0, 26rem);
+}
+
+.clipping.spread {
+  grid-template-columns: 1fr;
+}
+
+.plan-drawing {
+  margin: 1rem 0 1.4rem;
+  max-width: 34rem;
+  padding: 0.6rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.plan-drawing img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
