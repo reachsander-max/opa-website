@@ -1551,3 +1551,129 @@ body.lightbox-open {
     padding: 1.25rem;
   }
 }
+
+/* ---------- Ebook availability (Books pages) ----------
+   Coming soon: <span class="ebook-btn ebook-coming-soon" data-ebook-id="...">
+   Live:        <a class="ebook-btn ebook-live" data-ebook-id="..." href="..." target="_blank" rel="noopener noreferrer"> */
+.ebook-offer {
+  margin: 1.4rem 0 0.2rem;
+  padding: 1rem 1.1rem 1.05rem;
+  background: linear-gradient(180deg, #fffdf6 0%, #ffffff 100%);
+  border: 1px solid #e4d3a2;
+  border-left: 4px solid var(--gold);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow);
+}
+
+.ebook-offer-title {
+  margin: 0 0 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-text);
+}
+
+.ebook-slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem 1.2rem;
+}
+
+.ebook-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  max-width: 100%;
+}
+
+.ebook-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  max-width: 100%;
+  min-height: 52px;
+  padding: 0.55rem 1.25rem 0.55rem 1rem;
+  border-radius: 999px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+
+.ebook-btn .ebook-icon {
+  flex: none;
+}
+
+.ebook-btn .ebook-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.ebook-btn .ebook-label {
+  font-size: 1.04rem;
+}
+
+.ebook-btn .ebook-edition {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  opacity: 0.92;
+}
+
+.ebook-btn.ebook-coming-soon {
+  color: #fff;
+  background: linear-gradient(135deg, #0b1f3a 0%, #12315c 45%, #1a4bb0 100%);
+  border: 2px solid var(--gold);
+  box-shadow: 0 0 0 3px rgba(212, 166, 58, 0.22), 0 8px 18px rgba(11, 31, 58, 0.18);
+  cursor: default;
+}
+
+.ebook-btn.ebook-coming-soon .ebook-icon,
+.ebook-btn.ebook-coming-soon .ebook-edition {
+  color: #f0d27a;
+}
+
+.ebook-btn.ebook-live {
+  color: #1a1404;
+  background: linear-gradient(135deg, #f3d98a 0%, #d4a63a 55%, #c4922a 100%);
+  border: 2px solid #a87a16;
+  box-shadow: 0 8px 18px rgba(122, 90, 12, 0.24);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ebook-btn.ebook-live .ebook-icon,
+.ebook-btn.ebook-live .ebook-edition {
+  color: #3d2c05;
+}
+
+a.ebook-btn.ebook-live:hover {
+  color: #1a1404;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 22px rgba(122, 90, 12, 0.3);
+}
+
+a.ebook-btn.ebook-live:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 3px;
+}
+
+.ebook-stores {
+  margin: 0;
+  padding-left: 0.4rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 480px) {
+  .ebook-slot,
+  .ebook-btn {
+    width: 100%;
+  }
+}
