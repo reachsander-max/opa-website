@@ -1867,3 +1867,76 @@ html[lang="nl"] .ebook-star-label {
     opacity: 0.35;
   }
 }
+
+/* ---------- EBooks starburst: attached "Click here" button so visitors know it is a link ---------- */
+.ebook-star {
+  cursor: pointer;
+}
+
+.ebook-star-cta {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  top: calc(100% - 0.55rem);
+  transform: translateX(-50%) rotate(calc(-1 * var(--star-tilt)));
+  display: inline-block;
+  padding: 0.32rem 0.72rem 0.36rem;
+  border-radius: 999px;
+  background: #0b1f3a;
+  color: #ffe9a3;
+  border: 2px solid #f0d27a;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.45);
+  font-size: 0.8rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  text-shadow: none;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.ebook-star-cta .cta-tap {
+  display: none;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .ebook-star-cta .cta-click {
+    display: none;
+  }
+
+  .ebook-star-cta .cta-tap {
+    display: inline;
+  }
+}
+
+.ebook-star:hover .ebook-star-cta {
+  background: #f0d27a;
+  color: #0b1f3a;
+  border-color: #fff6cf;
+}
+
+.ebook-star:focus-visible .ebook-star-cta {
+  background: #f0d27a;
+  color: #0b1f3a;
+}
+
+.ebook-star:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 6px;
+  border-radius: 1.2rem;
+}
+
+@media (max-width: 760px) {
+  .ebook-star-cta {
+    top: calc(100% - 0.45rem);
+    padding: 0.28rem 0.6rem 0.3rem;
+    font-size: 0.74rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ebook-star-cta {
+    transition: none;
+  }
+}
