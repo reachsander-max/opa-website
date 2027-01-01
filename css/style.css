@@ -1930,3 +1930,58 @@ html[lang="nl"] .ebook-star-label {
   }
 }
 
+
+/* ---------- Comic ---------- */
+.comic-grid {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+.comic-grid .book-cover a {
+  aspect-ratio: 2 / 3;
+}
+.comic-grid .book-cover {
+  scroll-margin-top: 1rem;
+}
+.comic-start {
+  display: inline-block;
+  padding: 0.65rem 1.1rem;
+  border-radius: var(--radius-sm);
+  background: var(--navy);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.comic-start:hover,
+.comic-start:focus-visible {
+  text-decoration: underline;
+}
+.comic-lightbox .lightbox-dialog {
+  max-width: min(96vw, 80rem);
+}
+.comic-lightbox .lightbox-stage {
+  height: calc(94vh - 7.5rem);
+  max-height: calc(94vh - 7.5rem);
+  min-height: 0;
+  flex: 0 1 auto;
+}
+.comic-lightbox .lightbox-stage img {
+  max-height: 100%;
+}
+.comic-lightbox .lightbox-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding: 0.5rem 1rem;
+}
+#comic-full {
+  font-size: 0.9rem;
+}
+.comic-lightbox .lightbox-title {
+  font-size: 1rem;
+}
+@media (max-width: 480px) {
+  .comic-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
